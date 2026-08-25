@@ -22,7 +22,7 @@
     "@analyz/csv": "workspace:^",
     "@analyz/table": "workspace:^",
     "@vect/object-mapper": "^0.8.6",
-    "xlsx": "^0.18.5"
+    "xlsx": "npm:@stackline/xlsx@^1.0.6"
   },
   "repository": {
     "type": "git",
